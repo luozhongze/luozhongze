@@ -2,7 +2,7 @@
 
 📌 Currently I am a P.hD. student in Computer and Information Engineering [@T-Lab-CUHKSZ](https://github.com/T-Lab-CUHKSZ).
 
-🎓 M.Phil. in Computer and Information Engineering, The Chinese University of Hong Kong, Shenzhen  
+🎓 P.hD. in Computer and Information Engineering, The Chinese University of Hong Kong, Shenzhen  
 🎓 B.Eng. in Communication Engineering, Northeast Forestry University  
 
 ---
